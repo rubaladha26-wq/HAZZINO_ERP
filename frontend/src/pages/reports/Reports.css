@@ -1,0 +1,197 @@
+
+.report-page {
+  padding: 25px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  color: #243047;
+}
+
+.report-page h1 {
+  font-size: 26px;
+}
+
+.report-page > p {
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+.report-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.report-card h2 {
+  font-size: 19px;
+  margin-top: 0;
+}
+
+.report-card h3 {
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.report-card textarea,
+.report-card input,
+.report-card select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dce2eb;
+  border-radius: 7px;
+  margin: 7px 0 15px;
+}
+
+.report-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.report-card label {
+  display: block;
+  font-weight: 600;
+}
+
+.report-card button,
+.report-filter button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.report-card button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.report-task {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px;
+  border: 1px solid #e5eaf1;
+  border-radius: 7px;
+  margin: 8px 0;
+}
+
+.status-completed {
+  color: #15803d;
+}
+
+.status-pending {
+  color: #d97706;
+}
+
+.report-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.report-stat {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.report-stat h3 {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.report-stat strong {
+  font-size: 26px;
+  color: #2563eb;
+}
+
+.report-table-wrap {
+  overflow-x: auto;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.report-table th,
+.report-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e5eaf1;
+  text-align: left;
+  font-size: 13px;
+}
+
+.report-table th {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.progress-track {
+  display: inline-block;
+  width: 90px;
+  height: 8px;
+  border-radius: 10px;
+  background: #e2e8f0;
+  margin-right: 8px;
+  overflow: hidden;
+}
+
+.progress-value {
+  height: 100%;
+  background: #2563eb;
+}
+
+.report-filter {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.report-filter label {
+  min-width: 130px;
+}
+
+.report-filter input,
+.report-filter select {
+  display: block;
+}
+
+.report-success {
+  color: #15803d;
+  background: #dcfce7;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+.report-error {
+  color: #991b1b;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+@media (max-width: 900px) {
+  .report-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .report-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-page {
+    padding: 12px;
+  }
+}

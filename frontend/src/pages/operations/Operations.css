@@ -1,0 +1,158 @@
+
+.operations-page {
+  padding: 25px;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #243047;
+}
+
+.operations-page h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.operations-page > p {
+  color: #64748b;
+}
+
+.operations-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 18px 0;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.operations-card input,
+.operations-card select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #dce2eb;
+  border-radius: 7px;
+}
+
+.operations-page button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.operations-filters {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.employee-card h3 {
+  margin-top: 0;
+}
+
+.availability {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 12px;
+}
+
+.availability.Available {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.availability.Busy,
+.availability.Overloaded {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.availability.On.Leave {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.availability.Balanced {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tags span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.asset-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+}
+
+.operations-error {
+  color: #991b1b;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 7px;
+}
+
+.client-view {
+  max-width: 900px;
+  margin: auto;
+}
+
+.client-footer {
+  margin-top: 35px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 15px;
+}
+
+@media (max-width: 950px) {
+  .employee-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .operations-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .employee-grid,
+  .operations-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .operations-page {
+    padding: 12px;
+  }
+
+  .asset-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
